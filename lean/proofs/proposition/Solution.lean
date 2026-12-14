@@ -100,7 +100,7 @@ private theorem doubledWiener_iso {V W : Type*} [Fintype V] [Fintype W]
   exact Fintype.sum_equiv e.toEquiv _ _ fun v =>
     Fintype.sum_equiv e.toEquiv _ _ fun w => same v w
 
-theorem wishpool_proof : wishpool_target_prop := by
+theorem wishpool_solution : wishpool_target_prop := by
   refine ⟨cycleDistances.1, fun gone => ⟨?_, ?_⟩⟩
   · exact (deletionIso gone).connected_iff.mp pathDistances.1
   · rw [← doubledWiener_iso (deletionIso gone) pathDistances.1]
